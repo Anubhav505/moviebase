@@ -28,7 +28,7 @@ function App() {
     const timer = setTimeout(async () => {
       const result = await searchMovies(search)
       setPopular(result)
-    }, 500)
+    }, 400)
 
     return (() => clearTimeout(timer))
   }, [search])
